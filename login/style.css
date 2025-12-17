@@ -1,0 +1,120 @@
+/* BACKGROUND */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+.background {
+  position: relative;
+  display: flex;
+}
+.background img {
+  width: 100%;
+  height: 99.9vh;
+}
+/* CONTAINER */
+
+.login-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  justify-content: center;
+}
+
+/* MINECRAFT STYLE LOGO */
+.logo {
+  font-size: 48px;
+  font-weight: 900;
+  color: white;
+  -webkit-text-stroke: 3px black;
+  text-shadow: 4px 4px 0px #000;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+/* LOGIN BOX */
+.login-box {
+  background: #2a2323;
+  padding: 30px;
+  width: 350px;
+  border-radius: 6px;
+  color: white;
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.8);
+}
+
+.login-box label {
+  font-size: 12px;
+  font-weight: bold;
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.login-box input {
+  width: 100%;
+  height: 35px;
+  background: #1d1d1d;
+  border: none;
+  outline: none;
+  border-radius: 3px;
+  padding-left: 10px;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* OPTIONS ROW */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin: 10px 0 15px;
+}
+
+.options a {
+  color: #8dbfe3;
+  text-decoration: none;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  width: 100%;
+  height: 45px;
+  background: #218337;
+  border: none;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 4px;
+  color: white;
+  text-shadow: 2px 2px black;
+}
+
+.login-btn:hover {
+  background-color: transparent;
+  border: 1px solid #218337;
+}
+
+/* SIGN UP */
+.signup {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.signup a {
+  color: #8dbfe3;
+  text-decoration: none;
+}
+.back {
+  margin: 1rem 0 0 0;
+  color: #218337;
+  text-decoration: none;
+  padding: 1rem 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 900;
+}

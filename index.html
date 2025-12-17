@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BllokCraft</title>
+
+    <!-- CSS i jashtëm -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ========== HEADER ========== -->
+    <header>
+      <div class="container header-inner">
+        <nav class="nav-bar">
+          <div class="logo">
+            <a href="/index.html">
+              <img
+                src="/assets/images/minecraft-logo.svg"
+                alt="minecraft-logo"
+              />
+            </a>
+          </div>
+
+          <!-- Hamburger button -->
+          <button class="nav-toggle" aria-label="Hap mbyll menun">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul class="nav-menu">
+            <li><a href="#">loja</a></li>
+            <li><a href="#">shkarko</a></li>
+            <li><a href="#">lajme</a></li>
+            <li><a href="#">dyqan</a></li>
+            <li><a href="#">mbeshtetje</a></li>
+          </ul>
+        </nav>
+
+        <div class="auth-buttons">
+          <button class="btn-blej btn">blej</button>
+          <button class="btn-hyr btn">
+            <a href="login/index.html">hyr</a>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ========== BACKGROUND WRAPPER ========== -->
+    <div class="background-wrapper">
+      <section class="homepage">
+        <!-- HERO SECTION -->
+        <section class="first-section container" id="shkarko">
+          <div class="hero-left">
+            <h1>
+              nderto, eksploro. <br />
+              mbijeto.
+            </h1>
+
+            <p>
+              BllokCraft eshte nje demonstrim i frymezuar nga faqja e Minecraft.
+              Eksploro botët e tua unike, mbijeto natën dhe krijo gjithçka që
+              mund të imagjinosh!
+            </p>
+
+            <div class="hero-buttons">
+              <button class="btn-shkarko btn">
+                <a href="/shkarko/index.html">Shkarko</a>
+              </button>
+              <button class="btn-shiko-lajmet btn">shiko lajmet</button>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <img
+              src="/assets/images/Minecraft_-_A_New_World-removebg-preview.png"
+              alt="minecraft world"
+            />
+            <img
+              src="/assets/images/minecraft-characters-removebg-preview.png"
+              alt="characters"
+            />
+          </div>
+        </section>
+
+        <!-- VERSIONET -->
+        <section class="versions-section">
+          <div class="versions-title container">
+            <h1>eksploro versionet</h1>
+            <p>kryefaqe / shkarko</p>
+          </div>
+
+          <section class="versions-list container">
+            <div class="version-card img-size">
+              <img src="/assets/images/javaed.jpg" alt="minecraft java" />
+              <h3 id="java">Minecraft</h3>
+              <p>Sandbox Survival, Adventure Single-player + Multiplayer</p>
+              <button class="btn-version">
+                <a href="java/index.html">meso me shume</a>
+              </button>
+            </div>
+
+            <div class="version-card img-size">
+              <img src="/assets/images/dunged.webp" alt="minecraft dungeon" />
+              <h3 id="dungeon">Minecraft Dungeon</h3>
+              <p>Dungeon Crawl, Action RPG Single-player + Multiplayer</p>
+              <button class="btn-version">meso me shume</button>
+            </div>
+
+            <div class="version-card img-size">
+              <img src="/assets/images/legends.webp" alt="minecraft legends" />
+              <h3 id="legends">Minecraft Legends</h3>
+              <p>Action RPG, Strategy Single-player + Multiplayer</p>
+              <button class="btn-version">meso me shume</button>
+            </div>
+          </section>
+        </section>
+
+        <!-- LAJME -->
+        <section class="news-section container" id="lajme">
+          <div class="news-title">
+            <h1>lajme dhe njoftime</h1>
+            <p>kryefaqe / lajme</p>
+          </div>
+
+          <section class="news-wrapper">
+            <div class="news-main-box news-box">
+              <img
+                src="/assets/images/world-of-minecraft.png"
+                alt="world update"
+              />
+              <h4>perditesim: Bote te reja</h4>
+              <p>eksploro biome te gjelbra dhe struktura te reja.</p>
+              <button class="btn btn-news">lexo me shume</button>
+            </div>
+
+            <div class="news-side-boxes">
+              <div class="news-box">
+                <img
+                  src="/assets/images/texture-packs.jpg"
+                  alt="texture packs"
+                />
+                <h4>pakete teksturash</h4>
+                <p>pamje te fresketa • 3 min lexim</p>
+              </div>
+
+              <div class="news-box">
+                <img src="/assets/images/community.jpg" alt="community" />
+                <h4>Ngjarje komuniteti</h4>
+                <p>sfide kreative • 5 min lexim</p>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <!-- VIDEO SECTION -->
+        <section class="bg-video container">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/ANgI2o_Jinc?si=s81n4jLBiQs3nRmP"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+          <p class="video-hint">
+            Kliko videon për play / pause — Dy klikime për fullscreen
+          </p>
+        </section>
+      </section>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+      <ul class="footer-box">
+        <h3>rreth</h3>
+        <li><a href="#">ekipi</a></li>
+        <li><a href="#">karriera</a></li>
+        <li><a href="#">privatesia</a></li>
+      </ul>
+
+      <ul class="footer-box">
+        <h3>produkte</h3>
+        <li><a href="#java">Java</a></li>
+        <li><a href="#dungeon">Dungeon</a></li>
+        <li><a href="#legends">legends</a></li>
+      </ul>
+
+      <ul class="footer-box">
+        <h3>mbeshtetje</h3>
+        <li><a href="#">Q&A</a></li>
+        <li><a href="#">kontakt</a></li>
+
+        <li><a href="">Qendra e ndihmes</a></li>
+      </ul>
+
+      <ul class="footer-box">
+        <h3>komuniteti</h3>
+        <li><a href="#">forumi</a></li>
+        <li><a href="#">Ngjarje</a></li>
+        <li><a href="#">rregullat</a></li>
+      </ul>
+    </footer>
+
+    <section class="outer-footer">
+      <p>© <span id="year"></span> Minecraft. Create your own world</p>
+    </section>
+
+    <!-- JavaScript i jashtëm -->
+    <script src="script.js"></script>
+  </body>
+</html>
