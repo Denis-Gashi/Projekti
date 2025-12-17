@@ -235,25 +235,28 @@ header {
   align-items: center;
   gap: 1rem;
   background-color: #0e1317;
-  padding: 2rem 0;
+  padding: 6rem 0;
 }
 .games {
   width: 25%;
-  height: 70%;
+  height: 50vh;
   display: flex;
   flex-direction: column;
   text-align: center;
   align-items: center;
   gap: 1rem;
   border: 1px solid #888;
+  padding-bottom: 1rem;
 }
-.games h5 {
+.games h5,
+.games-triple h5 {
   font-size: 2rem;
   text-transform: capitalize;
   color: #218337;
 }
 
-.games p {
+.games p,
+.games-triple h5 {
   width: 100%;
 }
 .games img {
@@ -264,14 +267,26 @@ header {
 .games img:first-child {
   object-position: top;
 }
-
 .games-triple {
   width: 25%;
-  border: 1px solid red;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: space-evenly;
+  border: 1px solid #888;
+  padding-bottom: 1rem;
+  gap: 0.5rem;
+  overflow: hidden;
 }
 
-.games-triple img {
+.games-img-wrapper {
   width: 100%;
+}
+.games-img-wrapper img {
+  width: 100%;
+  height: 100px;
   object-fit: cover;
 }
 
@@ -304,8 +319,4 @@ footer {
   text-align: center;
   padding: 1rem;
   font-size: 0.8rem;
-}
-
-body {
-  color: red;
 }
