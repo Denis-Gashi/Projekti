@@ -5,10 +5,7 @@
 }
 
 body {
-}
-
-body {
-  background-color: #171615;
+  background-color: #000000;
   color: #fff;
 }
 ul,
@@ -19,7 +16,6 @@ button {
 
 a {
   color: inherit;
-
   text-decoration: none;
 }
 
